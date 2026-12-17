@@ -1,6 +1,6 @@
-# Predição Just-In-Time de Defeitos de Software com Aprendizagem Profunda
+# Redes neurais para predição Defeitos de Software em nível de commit 
 
-Projeto final da disciplina de **Aprendizagem Profunda** da Universidade Federal do Estado do Rio de Janeiro (UNIRIO), utilizando o dataset **ApacheJIT**.
+Projeto final da disciplina de **Aprendizagem Profunda** da (UNIRIO) período 2026.2.
 
 | Informação | Descrição |
 | --- | --- |
